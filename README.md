@@ -66,6 +66,7 @@ This repository contains independently redesigned parts compatible with the **LU
 ## 🔧 Current Parts
 
 - Support Guide Dégau – Ref Lurem151122110 (2 variants)
+- Roue dentée - Ref Lurem 149701710
 
 More parts may be added over time.
 
@@ -83,4 +84,4 @@ You can use, modify, sell, remix, print, or machine these parts freely.
 
 Suggestions, improvements, and remixes are welcome.
 
-If you improve a part, feel free to submit a pull request.
+If you improve or create  a part, feel free to submit a pull request.
