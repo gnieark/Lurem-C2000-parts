@@ -2,6 +2,10 @@
 Reference: Lurem151122110  
 Machine: LUREM C2000 (1984)
 
+
+![apercu](lurem-guige-part2.png)
+
+
 This part replaces the original jointer fence support component.
 
 ⚠️ This is not a direct copy of the original molded/machined part.
